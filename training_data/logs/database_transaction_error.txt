@@ -1,0 +1,29 @@
+[2025-12-11 14:20:01,105] [INFO] [PaymentWorker-1] Processing batch_id=99421 processed_count=500
+[2025-12-11 14:20:01,450] [INFO] [PaymentWorker-2] Processing batch_id=99422 processed_count=12
+[2025-12-11 14:20:02,110] [INFO] [API-Gateway] Incoming POST /v1/payments/process - 200 OK - 45ms
+[2025-12-11 14:20:02,115] [INFO] [PaymentWorker-1] Acquiring lock for wallet_id=user_8821X
+[2025-12-11 14:20:02,118] [INFO] [PaymentWorker-3] Acquiring lock for ledger_entry_id=LG_99102
+[2025-12-11 14:20:02,800] [WARN] [DB-Pool] Connection pool usage at 85% (85/100 connections active)
+[2025-12-11 14:20:03,200] [WARN] [SlowQuery] Query took 1205ms: UPDATE wallets SET balance = balance - 50.00 WHERE user_id = 'user_8821X'
+[2025-12-11 14:20:03,205] [ERROR] [PaymentWorker-1] Transaction Failed for request_id=req_abc123
+Traceback (most recent call last):
+  File "/app/services/payment/processor.py", line 145, in process_transaction
+    db.session.commit()
+  File "/usr/local/lib/python3.9/site-packages/sqlalchemy/orm/session.py", line 1451, in commit
+    self._transaction.commit(_to_root=True)
+  File "/usr/local/lib/python3.9/site-packages/sqlalchemy/engine/default.py", line 717, in do_execute
+    cursor.execute(statement, parameters)
+psycopg2.errors.DeadlockDetected: deadlock detected
+DETAIL:  Process 4521 waits for ShareLock on transaction 99102; blocked by process 4522.
+Process 4522 waits for ShareLock on transaction 99101; blocked by process 4521.
+HINT:  See server log for query details.
+CONTEXT:  while updating tuple (2, 14) in relation "wallets"
+
+[2025-12-11 14:20:03,206] [CRITICAL] [PaymentWorker-1] Unhandled Exception: (psycopg2.errors.DeadlockDetected) deadlock detected
+[SQL: UPDATE wallets SET balance = %(balance)s WHERE id = %(id)s]
+[parameters: {'balance': 1450.00, 'id': 'user_8821X'}]
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+
+[2025-12-11 14:20:03,210] [INFO] [PaymentWorker-1] Rolling back transaction...
+[2025-12-11 14:20:03,215] [ERROR] [HealthCheck] Worker-1 reported unhealthy state: DB_TRANSACTION_FAILURE
+[2025-12-11 14:20:03,220] [INFO] [Orchestrator] Restarting PaymentWorker-1 due to critical failure

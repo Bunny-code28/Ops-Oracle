@@ -1,0 +1,21 @@
+ # First time setup - configure your API key (only needed once)
+  python main.py setup
+
+  # Analyze a log file (uses API key from config)
+  python main.py analyze failed_build.log
+
+  # Use local model only (faster, no API needed)
+  python main.py analyze failed_build.log --local-only
+
+  # Train the local LLM model
+  python main.py train --logs-folder ./training_data/logs
+
+  # Download logs from GitHub
+  python main.py download --repo facebook/react --limit 10
+
+  # Check system status and configuration
+  python main.py status
+
+  # Interactive mode
+  python main.py interactive
+        """

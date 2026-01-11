@@ -1,0 +1,242 @@
+{
+  "custom_solutions": [
+    {
+      "error_type": "network_error",
+      "error_patterns": [],
+      "keywords": [
+        "network",
+        "error"
+      ],
+      "root_cause": "External LLM error: Anthropic API error: \"Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted\"",
+      "severity": "error",
+      "remediation_steps": [
+        {
+          "step": 1,
+          "action": {
+            "action": "Unable to get remediation from external LLM",
+            "command": null
+          },
+          "command": null,
+          "explanation": ""
+        }
+      ],
+      "prevention": null,
+      "added_at": "2025-12-17T07:59:33.760105",
+      "source": "user_added"
+    },
+    {
+      "error_type": "network_error",
+      "error_patterns": [],
+      "keywords": [
+        "network",
+        "error"
+      ],
+      "root_cause": "External LLM error: Anthropic API error: \"Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted\"",
+      "severity": "error",
+      "remediation_steps": [
+        {
+          "step": 1,
+          "action": {
+            "action": "Unable to get remediation from external LLM",
+            "command": null
+          },
+          "command": null,
+          "explanation": ""
+        }
+      ],
+      "prevention": null,
+      "added_at": "2025-12-17T08:15:58.486257",
+      "source": "user_added"
+    },
+    {
+      "error_type": "network_error",
+      "error_patterns": [],
+      "keywords": [
+        "network",
+        "error"
+      ],
+      "root_cause": "External LLM error: Anthropic API error: Header value must be str or bytes, not <class 'tuple'>",
+      "severity": "error",
+      "remediation_steps": [
+        {
+          "step": 1,
+          "action": {
+            "action": "Unable to get remediation from external LLM",
+            "command": null
+          },
+          "command": null,
+          "explanation": ""
+        }
+      ],
+      "prevention": null,
+      "added_at": "2025-12-17T08:20:53.776810",
+      "source": "user_added"
+    },
+    {
+      "error_type": "network_error",
+      "error_patterns": [],
+      "keywords": [
+        "network",
+        "error"
+      ],
+      "root_cause": "External LLM error: Anthropic API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-3-5-sonnet-20240620'}, 'request_id': 'req_011CWBWB7U24oXucEN46EfTQ'}",
+      "severity": "error",
+      "remediation_steps": [
+        {
+          "step": 1,
+          "action": {
+            "action": "Unable to get remediation from external LLM",
+            "command": null
+          },
+          "command": null,
+          "explanation": ""
+        }
+      ],
+      "prevention": null,
+      "added_at": "2025-12-17T08:23:48.024917",
+      "source": "user_added"
+    },
+    {
+      "error_type": "network_error",
+      "error_patterns": [],
+      "keywords": [
+        "network",
+        "error"
+      ],
+      "root_cause": "The root cause of the error is a version mismatch between the current Dart SDK version (3.0.0) and the version required by the 'infinite_scroll_pagination' package (>=3.2.0).",
+      "severity": "error",
+      "remediation_steps": [
+        {
+          "step": 1,
+          "action": {
+            "action": "Upgrade the Dart SDK to version 3.2.0 or later.",
+            "command": "flutter upgrade"
+          },
+          "command": null,
+          "explanation": ""
+        },
+        {
+          "step": 2,
+          "action": {
+            "action": "Downgrade the 'infinite_scroll_pagination' package to a version compatible with Dart 3.0.0.",
+            "command": "flutter pub add infinite_scroll_pagination:<compatible_version>"
+          },
+          "command": null,
+          "explanation": ""
+        },
+        {
+          "step": 3,
+          "action": {
+            "action": "Prevention: To prevent this error in the future, ensure that the Dart SDK version and the dependencies used in the project are compatible. Regularly check for and update to the latest stable versions of Flutter and Dart to avoid version conflicts.",
+            "command": null
+          },
+          "command": null,
+          "explanation": ""
+        }
+      ],
+      "prevention": null,
+      "added_at": "2025-12-17T08:30:15.747460",
+      "source": "user_added"
+    },
+    {
+      "error_type": "network_error",
+      "error_patterns": [],
+      "keywords": [
+        "network",
+        "error"
+      ],
+      "root_cause": "The primary root cause of the error is an incompatibility between the current Dart SDK version (3.0.0) and the version required by the 'infinite_scroll_pagination' package (>=3.2.0).",
+      "severity": "error",
+      "remediation_steps": [
+        {
+          "step": 1,
+          "action": {
+            "action": "Upgrade the Dart SDK to version 3.2.0 or later to meet the dependency requirements.",
+            "command": "flutter upgrade"
+          },
+          "command": null,
+          "explanation": ""
+        },
+        {
+          "step": 2,
+          "action": {
+            "action": "Downgrade the 'infinite_scroll_pagination' package to a version compatible with Dart 3.0.0, as suggested in the error message.",
+            "command": "flutter pub add infinite_scroll_pagination^3.2.0"
+          },
+          "command": null,
+          "explanation": ""
+        },
+        {
+          "step": 3,
+          "action": {
+            "action": "Run 'flutter pub get' to resolve the dependencies and ensure the project can be built successfully.",
+            "command": "flutter pub get"
+          },
+          "command": null,
+          "explanation": ""
+        },
+        {
+          "step": 4,
+          "action": {
+            "action": "Prevention: To prevent this error in the future, ensure that the project's dependencies are compatible with the Dart SDK version being used. Regularly update the Dart SDK and dependency versions to the latest stable releases to avoid such compatibility issues.",
+            "command": null
+          },
+          "command": null,
+          "explanation": ""
+        }
+      ],
+      "prevention": null,
+      "added_at": "2025-12-17T09:54:56.292698",
+      "source": "user_added"
+    },
+    {
+      "error_type": "network_error",
+      "error_patterns": [],
+      "keywords": [
+        "network",
+        "error"
+      ],
+      "root_cause": "{\n    \"stage1_verification\": {\n        \"is_correct\": true,\n        \"corrected_error_type\": null,\n        \"corrected_severity\": null,\n        \"explanation\": \"The Stage 1 analysis correctly identified the error type as a network_error based on the log content. The high confidence levels of 98.25% for the error type and 99.43% overall indicate that the analysis is accurate.\"\n    },\n    \"root_causes\": [\n        \"The primary root cause of the error is a version mismatch between the Dart SDK version i",
+      "severity": "error",
+      "remediation_steps": [
+        {
+          "step": 1,
+          "action": {
+            "action": "{\n    \"stage1_verification\": {\n        \"is_correct\": true,\n        \"corrected_error_type\": null,\n        \"corrected_severity\": null,\n        \"explanation\": \"The Stage 1 analysis correctly identified the error type as a network_error based on the log content. The high confidence levels of 98.25% for the error type and 99.43% overall indicate that the analysis is accurate.\"\n    },\n    \"root_causes\": [\n        \"The primary root cause of the error is a version mismatch between the Dart SDK version installed on the system (3.0.0) and the version required by the 'infinite_scroll_pagination' dependency (>=3.2.0).\",\n        \"A secondary root cause could be a potential issue with the project's dependency management or the failure to properly manage and upgrade dependencies.\"\n    ],\n    \"error_analysis\": [\n        {\n            \"line_numbers\": [18, 19, 20, 21],\n            \"error_type\": \"version_mismatch\",\n            \"description\": \"The log shows that the Dart SDK version installed is 3.0.0, while the 'infinite_scroll_pagination' dependency requires a version of 3.2.0 or later. This version mismatch is causing the resolution failure and the inability to fetch the dependencies.\"\n        }\n    ],\n    \"remediation_steps\": [\n        {\n            \"step\": 1,\n            \"action\": \"Upgrade the Dart SDK to version 3.2.0 or later to meet the dependency requirements.\",\n            \"command\": \"sudo apt-get update && sudo apt-get install dart=3.2.0\"\n        },\n        {\n            \"step\": 2,\n            \"action\": \"If upgrading the Dart SDK is not possible, try downgrading the 'infinite_scroll_pagination' dependency to a version compatible with Dart 3.0.0.\",\n            \"command\": \"flutter pub upgrade infinite_scroll_pagination --version ^3.0.0\"\n        }\n    ],\n    \"prevention\": \"To prevent this error in the future, implement the following practices:\n1. Regularly monitor and upgrade the Dart SDK version used in the project to stay up-to-date with the latest stable releases.\n2. Carefully manage project dependencies, ensuring that they are compatible with the Dart SDK version being used.\n3. Implement dependency locking or version pinning to prevent unintended version changes that can cause compatibility issues.\n4. Regularly run 'flutter pub upgrade' and 'flutter pub outdated' commands to identify and address dependency conflicts early in the development process.\"\n}",
+            "command": null
+          },
+          "command": null,
+          "explanation": ""
+        }
+      ],
+      "prevention": null,
+      "added_at": "2025-12-17T10:28:32.391061",
+      "source": "user_added"
+    },
+    {
+      "error_type": "network_error",
+      "error_patterns": [],
+      "keywords": [
+        "network",
+        "error"
+      ],
+      "root_cause": "External LLM error: Anthropic API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'This organization has been disabled.'}, 'request_id': 'req_011CX154BLWY8LnXTQrdp1PQ'}",
+      "severity": "error",
+      "remediation_steps": [
+        {
+          "step": 1,
+          "action": {
+            "action": "Unable to get remediation from external LLM",
+            "command": null
+          },
+          "command": null,
+          "explanation": ""
+        }
+      ],
+      "prevention": null,
+      "added_at": "2026-01-11T11:22:54.727771",
+      "source": "user_added"
+    }
+  ],
+  "updated_at": "2026-01-11T11:22:54.739146"
+}

@@ -1,0 +1,29 @@
+{
+    "llm": {
+        "provider": "gemini",
+        "model": "gemini-1.5-flash",
+        "confidence_threshold": 0.7,
+        "always_verify": false
+    },
+    "local_model": {
+        "path": "./models/local_llm/best_model.pt",
+        "config": "medium"
+    },
+    "training": {
+        "epochs": 10,
+        "batch_size": 8,
+        "learning_rate": 0.0001,
+        "use_synthetic": true,
+        "synthetic_samples": 2000
+    },
+    "paths": {
+        "training_data": "./training_data/logs",
+        "models": "./models",
+        "outputs": "./outputs"
+    },
+    "analysis": {
+        "max_log_size_mb": 10,
+        "context_lines_before": 4,
+        "context_lines_after": 6
+    }
+}
